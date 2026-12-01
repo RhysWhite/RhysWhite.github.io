@@ -1,32 +1,32 @@
 {
-  "updated": "2026-11-01T10:11:31.73455579Z",
+  "updated": "2026-12-01T20:35:04.773454154Z",
   "source": "boast",
-  "snapshot": "20261101T101131Z-doi-10.64898-2026.07.26.740842.json",
+  "snapshot": "20261201T203504Z-doi-10.64898-2026.07.26.740842.json",
   "metrics": {
     "citations": {
       "value": 0,
       "provider": "openalex",
-      "as_of": "2026-11-01T10:11:27.95049568Z"
+      "as_of": "2026-12-01T20:34:40.531021873Z"
     },
     "stars": {
       "value": 1,
       "provider": "github",
-      "as_of": "2026-11-01T10:11:27.89845549Z"
+      "as_of": "2026-12-01T20:34:40.484625015Z"
     },
     "release_downloads": {
       "value": 0,
       "provider": "github",
-      "as_of": "2026-11-01T10:11:27.89845549Z"
+      "as_of": "2026-12-01T20:34:40.484625015Z"
     },
     "pypi_downloads": {
-      "value": 20,
+      "value": 30,
       "provider": "pypi",
-      "as_of": "2026-11-01T10:11:27.976758606Z"
+      "as_of": "2026-12-01T20:34:40.451589668Z"
     },
     "downloads": {
-      "value": 152,
+      "value": 176,
       "provider": "bioconda",
-      "as_of": "2026-11-01T10:11:27.762229956Z"
+      "as_of": "2026-12-01T20:34:41.025501123Z"
     }
   }
 }
