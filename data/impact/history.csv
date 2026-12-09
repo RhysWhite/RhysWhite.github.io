@@ -54,3 +54,27 @@ branchsnv,pypi_downloads,2026-12-01T20:35:05.051733305Z,54,ok,PyPI Stats,https:/
 branchsnv,forks,2026-12-01T20:35:05.213920343Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv,point-in-time,Imported from 20261201T203517Z-doi-10.5281-zenodo.21919038.json
 branchsnv,stars,2026-12-01T20:35:05.213920343Z,1,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv,point-in-time,Imported from 20261201T203517Z-doi-10.5281-zenodo.21919038.json
 branchsnv,downloads,2026-12-01T20:35:05.344874328Z,119,ok,Anaconda.org,https://api.anaconda.org/package/bioconda/branchsnv,cumulative,Imported from 20261201T203517Z-doi-10.5281-zenodo.21919038.json
+branchsnv,benchmark_downloads,2026-12-09T21:50:08Z,,not_applicable,Zenodo,,all versions; unique downloads,No archive configured
+branchsnv,benchmark_views,2026-12-09T21:50:08Z,,not_applicable,Zenodo,,all versions; unique views,No archive configured
+branchsnv,citations,2026-12-09T21:50:08Z,,not_applicable,Crossref,,cumulative; journal article DOI only,No journal publication DOI configured
+branchsnv,downloads,2026-12-09T21:50:08Z,,unavailable,Anaconda.org,https://api.anaconda.org/package/bioconda/branchsnv,cumulative,KeyError
+branchsnv,external_contributors,2026-12-09T21:50:08Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv/contributors?per_page=100&anon=false,identified default-branch commit contributors,
+branchsnv,external_issues,2026-12-09T21:50:08Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv/issues?state=all&per_page=100,"currently visible issues, all states",
+branchsnv,external_prs,2026-12-09T21:50:08Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv/issues?state=all&per_page=100,"currently visible pull requests, all states",
+branchsnv,forks,2026-12-09T21:50:08Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv,point-in-time,
+branchsnv,pypi_downloads,2026-12-09T21:50:08Z,56,ok,PyPI Stats,https://pypistats.org/api/packages/branchsnv/recent,trailing 30 days,
+branchsnv,stars,2026-12-09T21:50:08Z,1,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv,point-in-time,
+branchsnv,zenodo_downloads,2026-12-09T21:50:08Z,10,ok,Zenodo,https://zenodo.org/api/records/21919038,all versions; unique downloads,
+branchsnv,zenodo_views,2026-12-09T21:50:08Z,81,ok,Zenodo,https://zenodo.org/api/records/21919038,all versions; unique views,
+nexcision,benchmark_downloads,2026-12-09T21:50:08Z,4,ok,Zenodo,https://zenodo.org/api/records/21935598,all versions; unique downloads,
+nexcision,benchmark_views,2026-12-09T21:50:08Z,25,ok,Zenodo,https://zenodo.org/api/records/21935598,all versions; unique views,
+nexcision,citations,2026-12-09T21:50:08Z,0,ok,Crossref,https://api.crossref.org/works/10.1099%2Fmgen.0.001926,cumulative; journal article DOI only,
+nexcision,downloads,2026-12-09T21:50:08Z,,unavailable,Anaconda.org,https://api.anaconda.org/package/bioconda/nexcision,cumulative,KeyError
+nexcision,external_contributors,2026-12-09T21:50:08Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision/contributors?per_page=100&anon=false,identified default-branch commit contributors,
+nexcision,external_issues,2026-12-09T21:50:08Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision/issues?state=all&per_page=100,"currently visible issues, all states",
+nexcision,external_prs,2026-12-09T21:50:08Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision/issues?state=all&per_page=100,"currently visible pull requests, all states",
+nexcision,forks,2026-12-09T21:50:08Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision,point-in-time,
+nexcision,pypi_downloads,2026-12-09T21:50:08Z,29,ok,PyPI Stats,https://pypistats.org/api/packages/nexcision/recent,trailing 30 days,
+nexcision,stars,2026-12-09T21:50:08Z,1,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision,point-in-time,
+nexcision,zenodo_downloads,2026-12-09T21:50:08Z,2,ok,Zenodo,https://zenodo.org/api/records/23357032,all versions; unique downloads,
+nexcision,zenodo_views,2026-12-09T21:50:08Z,69,ok,Zenodo,https://zenodo.org/api/records/23357032,all versions; unique views,

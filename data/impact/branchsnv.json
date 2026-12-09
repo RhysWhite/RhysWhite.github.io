@@ -2,33 +2,33 @@
   "metrics": {
     "stars": {
       "value": 1,
-      "as_of": "2026-12-01T20:35:05.213920343Z",
+      "as_of": "2026-12-09T21:50:08Z",
       "provider": "GitHub",
       "source": "https://api.github.com/repos/RhysWhite/branchsnv",
       "window": "point-in-time",
       "status": "ok",
-      "attempted_at": "2026-12-01T20:35:05.213920343Z",
-      "detail": "Imported from 20261201T203517Z-doi-10.5281-zenodo.21919038.json"
+      "attempted_at": "2026-12-09T21:50:08Z",
+      "detail": ""
     },
     "forks": {
       "value": 0,
-      "as_of": "2026-12-01T20:35:05.213920343Z",
+      "as_of": "2026-12-09T21:50:08Z",
       "provider": "GitHub",
       "source": "https://api.github.com/repos/RhysWhite/branchsnv",
       "window": "point-in-time",
       "status": "ok",
-      "attempted_at": "2026-12-01T20:35:05.213920343Z",
-      "detail": "Imported from 20261201T203517Z-doi-10.5281-zenodo.21919038.json"
+      "attempted_at": "2026-12-09T21:50:08Z",
+      "detail": ""
     },
     "pypi_downloads": {
-      "value": 54,
-      "as_of": "2026-12-01T20:35:05.051733305Z",
+      "value": 56,
+      "as_of": "2026-12-09T21:50:08Z",
       "provider": "PyPI Stats",
       "source": "https://pypistats.org/api/packages/branchsnv/recent",
       "window": "trailing 30 days",
       "status": "ok",
-      "attempted_at": "2026-12-01T20:35:05.051733305Z",
-      "detail": "Imported from 20261201T203517Z-doi-10.5281-zenodo.21919038.json"
+      "attempted_at": "2026-12-09T21:50:08Z",
+      "detail": ""
     },
     "downloads": {
       "value": 119,
@@ -36,9 +36,89 @@
       "provider": "Anaconda.org",
       "source": "https://api.anaconda.org/package/bioconda/branchsnv",
       "window": "cumulative",
+      "status": "stale",
+      "attempted_at": "2026-12-09T21:50:08Z",
+      "detail": "KeyError"
+    },
+    "zenodo_views": {
+      "value": 81,
+      "as_of": "2026-12-09T21:50:08Z",
+      "provider": "Zenodo",
+      "source": "https://zenodo.org/api/records/21919038",
+      "window": "all versions; unique views",
       "status": "ok",
-      "attempted_at": "2026-12-01T20:35:05.344874328Z",
-      "detail": "Imported from 20261201T203517Z-doi-10.5281-zenodo.21919038.json"
+      "attempted_at": "2026-12-09T21:50:08Z",
+      "detail": ""
+    },
+    "zenodo_downloads": {
+      "value": 10,
+      "as_of": "2026-12-09T21:50:08Z",
+      "provider": "Zenodo",
+      "source": "https://zenodo.org/api/records/21919038",
+      "window": "all versions; unique downloads",
+      "status": "ok",
+      "attempted_at": "2026-12-09T21:50:08Z",
+      "detail": ""
+    },
+    "benchmark_views": {
+      "value": null,
+      "as_of": null,
+      "provider": "Zenodo",
+      "source": "",
+      "window": "all versions; unique views",
+      "status": "not_applicable",
+      "attempted_at": "2026-12-09T21:50:08Z",
+      "detail": "No archive configured"
+    },
+    "benchmark_downloads": {
+      "value": null,
+      "as_of": null,
+      "provider": "Zenodo",
+      "source": "",
+      "window": "all versions; unique downloads",
+      "status": "not_applicable",
+      "attempted_at": "2026-12-09T21:50:08Z",
+      "detail": "No archive configured"
+    },
+    "citations": {
+      "value": null,
+      "as_of": null,
+      "provider": "Crossref",
+      "source": "",
+      "window": "cumulative; journal article DOI only",
+      "status": "not_applicable",
+      "attempted_at": "2026-12-09T21:50:08Z",
+      "detail": "No journal publication DOI configured"
+    },
+    "external_issues": {
+      "value": 0,
+      "as_of": "2026-12-09T21:50:08Z",
+      "provider": "GitHub",
+      "source": "https://api.github.com/repos/RhysWhite/branchsnv/issues?state=all&per_page=100",
+      "window": "currently visible issues, all states",
+      "status": "ok",
+      "attempted_at": "2026-12-09T21:50:08Z",
+      "detail": ""
+    },
+    "external_prs": {
+      "value": 0,
+      "as_of": "2026-12-09T21:50:08Z",
+      "provider": "GitHub",
+      "source": "https://api.github.com/repos/RhysWhite/branchsnv/issues?state=all&per_page=100",
+      "window": "currently visible pull requests, all states",
+      "status": "ok",
+      "attempted_at": "2026-12-09T21:50:08Z",
+      "detail": ""
+    },
+    "external_contributors": {
+      "value": 0,
+      "as_of": "2026-12-09T21:50:08Z",
+      "provider": "GitHub",
+      "source": "https://api.github.com/repos/RhysWhite/branchsnv/contributors?per_page=100&anon=false",
+      "window": "identified default-branch commit contributors",
+      "status": "ok",
+      "attempted_at": "2026-12-09T21:50:08Z",
+      "detail": ""
     }
   }
 }

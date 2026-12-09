@@ -1,1 +1,61 @@
-{}
+{
+  "nexcision": {
+    "quarter": "2026-Q4",
+    "searched_at": "2026-12-09T21:50:08Z",
+    "query": "(\"NEXCISION\" OR \"github.com/RhysWhite/nexcision\")",
+    "status": "ok",
+    "reported_hits": 5,
+    "truncated": false,
+    "candidates": [
+      {
+        "id": "PPR1288820",
+        "source": "PPR",
+        "doi": "10.64898/2026.07.26.740842",
+        "title": "NEXCISION: exact, validated, and scalable excision of genomic regions from phylogenomic NEXUS matrices",
+        "authorString": "White RT.",
+        "pubYear": "2026"
+      },
+      {
+        "id": "31461141",
+        "source": "MED",
+        "doi": "10.1001/jamasurg.2019.2959",
+        "title": "Breast Cancer Recurrence in the Nipple-Areola Complex After Nipple-Sparing Mastectomy With Immediate Breast Reconstruction for Invasive Breast Cancer.",
+        "authorString": "Wu ZY, Kim HJ, Lee JW, Chung IY, Kim JS, Lee SB, Son BH, Eom JS, Kim SB, Gong GY, Kim HH, Ahn SH, Ko B.",
+        "pubYear": "2019"
+      },
+      {
+        "id": "36630919",
+        "source": "MED",
+        "doi": "10.1016/j.immuni.2022.12.004",
+        "title": "Role of MR1-driven signals and amphiregulin on the recruitment and repair function of MAIT cells during skin wound healing.",
+        "authorString": "du Halgouet A, Darbois A, Alkobtawi M, Mestdagh M, Alphonse A, Premel V, Yvorra T, Colombeau L, Rodriguez R, Zaiss D, El Morr Y, Bugaut H, Legoux F, Perrin L, Aractingi S, Golub R, Lantz O, Salou M.",
+        "pubYear": "2023"
+      },
+      {
+        "id": "8763895",
+        "source": "MED",
+        "doi": null,
+        "title": "THNLA-1 as radio/chemosensitiser of EMT-6 tumours in mice.",
+        "authorString": "Papadopoulou MV, Ji M, Bloomer WD.",
+        "pubYear": "1996"
+      },
+      {
+        "id": "9196339",
+        "source": "MED",
+        "doi": null,
+        "title": "Current practice in pharyngeal pouch surgery in England and Wales.",
+        "authorString": "Koay CB, Sharp HR, Bates GJ.",
+        "pubYear": "1997"
+      }
+    ]
+  },
+  "branchsnv": {
+    "quarter": "2026-Q4",
+    "searched_at": "2026-12-09T21:50:08Z",
+    "query": "(\"BRANCHSNV\" OR \"github.com/RhysWhite/branchsnv\")",
+    "status": "ok",
+    "reported_hits": 0,
+    "truncated": false,
+    "candidates": []
+  }
+}
