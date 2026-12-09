@@ -1,0 +1,24 @@
+{
+  "nexcision": {
+    "name": "NEXCISION",
+    "repository": "RhysWhite/nexcision",
+    "package": "nexcision",
+    "owner": "RhysWhite",
+    "publication_doi": "10.1099/mgen.0.001926",
+    "zenodo_software_record": 23357032,
+    "zenodo_software_doi": "10.5281/zenodo.23357032",
+    "zenodo_benchmark_record": 21935598,
+    "zenodo_benchmark_doi": "10.5281/zenodo.21935598"
+  },
+  "branchsnv": {
+    "name": "BRANCHSNV",
+    "repository": "RhysWhite/branchsnv",
+    "package": "branchsnv",
+    "owner": "RhysWhite",
+    "publication_doi": null,
+    "zenodo_software_record": 21919038,
+    "zenodo_software_doi": "10.5281/zenodo.21919038",
+    "zenodo_benchmark_record": null,
+    "zenodo_benchmark_doi": null
+  }
+}

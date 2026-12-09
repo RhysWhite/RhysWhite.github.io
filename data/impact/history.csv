@@ -1,0 +1,56 @@
+project,metric,observed_at,value,status,provider,source,window,detail
+nexcision,forks,2026-08-12T03:44:04.415147082Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision,point-in-time,Imported from 20260812T034407Z-doi-10.64898-2026.07.26.740842.json
+nexcision,stars,2026-08-12T03:44:04.415147082Z,1,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision,point-in-time,Imported from 20260812T034407Z-doi-10.64898-2026.07.26.740842.json
+nexcision,downloads,2026-08-12T03:44:04.626387033Z,37,ok,Anaconda.org,https://api.anaconda.org/package/bioconda/nexcision,cumulative,Imported from 20260812T034407Z-doi-10.64898-2026.07.26.740842.json
+branchsnv,forks,2026-08-15T05:17:17.451779382Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv,point-in-time,Imported from 20260815T051821Z-doi-10.5281-zenodo.21919038.json
+branchsnv,stars,2026-08-15T05:17:17.451779382Z,1,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv,point-in-time,Imported from 20260815T051821Z-doi-10.5281-zenodo.21919038.json
+branchsnv,pypi_downloads,2026-08-15T05:17:18.808316154Z,95,ok,PyPI Stats,https://pypistats.org/api/packages/branchsnv/recent,trailing 30 days,Imported from 20260815T051821Z-doi-10.5281-zenodo.21919038.json
+nexcision,downloads,2026-08-15T05:24:17.792687121Z,44,ok,Anaconda.org,https://api.anaconda.org/package/bioconda/nexcision,cumulative,Imported from 20260815T052519Z-doi-10.64898-2026.07.26.740842.json
+nexcision,forks,2026-08-15T05:24:17.874297505Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision,point-in-time,Imported from 20260815T052519Z-doi-10.64898-2026.07.26.740842.json
+nexcision,stars,2026-08-15T05:24:17.874297505Z,1,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision,point-in-time,Imported from 20260815T052519Z-doi-10.64898-2026.07.26.740842.json
+nexcision,downloads,2026-08-15T05:30:22.069586409Z,44,ok,Anaconda.org,https://api.anaconda.org/package/bioconda/nexcision,cumulative,Imported from 20260815T053025Z-doi-10.64898-2026.07.26.740842.json
+nexcision,forks,2026-08-15T05:30:22.184733192Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision,point-in-time,Imported from 20260815T053025Z-doi-10.64898-2026.07.26.740842.json
+nexcision,stars,2026-08-15T05:30:22.184733192Z,1,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision,point-in-time,Imported from 20260815T053025Z-doi-10.64898-2026.07.26.740842.json
+branchsnv,forks,2026-08-15T05:30:26.063024755Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv,point-in-time,Imported from 20260815T053030Z-doi-10.5281-zenodo.21919038.json
+branchsnv,stars,2026-08-15T05:30:26.063024755Z,1,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv,point-in-time,Imported from 20260815T053030Z-doi-10.5281-zenodo.21919038.json
+branchsnv,pypi_downloads,2026-08-15T05:30:30.195549577Z,95,ok,PyPI Stats,https://pypistats.org/api/packages/branchsnv/recent,trailing 30 days,Imported from 20260815T053030Z-doi-10.5281-zenodo.21919038.json
+nexcision,downloads,2026-08-18T12:58:13.706424712Z,50,ok,Anaconda.org,https://api.anaconda.org/package/bioconda/nexcision,cumulative,Imported from 20260818T125818Z-doi-10.64898-2026.07.26.740842.json
+nexcision,forks,2026-08-18T12:58:13.954807732Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision,point-in-time,Imported from 20260818T125818Z-doi-10.64898-2026.07.26.740842.json
+nexcision,stars,2026-08-18T12:58:13.954807732Z,1,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision,point-in-time,Imported from 20260818T125818Z-doi-10.64898-2026.07.26.740842.json
+nexcision,pypi_downloads,2026-08-18T12:58:14.580017723Z,146,ok,PyPI Stats,https://pypistats.org/api/packages/nexcision/recent,trailing 30 days,Imported from 20260818T125818Z-doi-10.64898-2026.07.26.740842.json
+branchsnv,downloads,2026-08-18T12:58:18.244786952Z,19,ok,Anaconda.org,https://api.anaconda.org/package/bioconda/branchsnv,cumulative,Imported from 20260818T125824Z-doi-10.5281-zenodo.21919038.json
+branchsnv,pypi_downloads,2026-08-18T12:58:18.396719728Z,111,ok,PyPI Stats,https://pypistats.org/api/packages/branchsnv/recent,trailing 30 days,Imported from 20260818T125824Z-doi-10.5281-zenodo.21919038.json
+branchsnv,forks,2026-08-18T12:58:18.469117789Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv,point-in-time,Imported from 20260818T125824Z-doi-10.5281-zenodo.21919038.json
+branchsnv,stars,2026-08-18T12:58:18.469117789Z,1,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv,point-in-time,Imported from 20260818T125824Z-doi-10.5281-zenodo.21919038.json
+nexcision,downloads,2026-09-01T08:23:49.772471463Z,66,ok,Anaconda.org,https://api.anaconda.org/package/bioconda/nexcision,cumulative,Imported from 20260901T082353Z-doi-10.64898-2026.07.26.740842.json
+nexcision,forks,2026-09-01T08:23:49.794864873Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision,point-in-time,Imported from 20260901T082353Z-doi-10.64898-2026.07.26.740842.json
+nexcision,stars,2026-09-01T08:23:49.794864873Z,1,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision,point-in-time,Imported from 20260901T082353Z-doi-10.64898-2026.07.26.740842.json
+nexcision,pypi_downloads,2026-09-01T08:23:53.363550599Z,162,ok,PyPI Stats,https://pypistats.org/api/packages/nexcision/recent,trailing 30 days,Imported from 20260901T082353Z-doi-10.64898-2026.07.26.740842.json
+branchsnv,downloads,2026-09-01T08:23:53.595532899Z,34,ok,Anaconda.org,https://api.anaconda.org/package/bioconda/branchsnv,cumulative,Imported from 20260901T082358Z-doi-10.5281-zenodo.21919038.json
+branchsnv,pypi_downloads,2026-09-01T08:23:53.706487798Z,137,ok,PyPI Stats,https://pypistats.org/api/packages/branchsnv/recent,trailing 30 days,Imported from 20260901T082358Z-doi-10.5281-zenodo.21919038.json
+branchsnv,forks,2026-09-01T08:23:53.799858172Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv,point-in-time,Imported from 20260901T082358Z-doi-10.5281-zenodo.21919038.json
+branchsnv,stars,2026-09-01T08:23:53.799858172Z,1,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv,point-in-time,Imported from 20260901T082358Z-doi-10.5281-zenodo.21919038.json
+nexcision,downloads,2026-10-01T09:51:29.349875688Z,85,ok,Anaconda.org,https://api.anaconda.org/package/bioconda/nexcision,cumulative,Imported from 20261001T095133Z-doi-10.64898-2026.07.26.740842.json
+nexcision,forks,2026-10-01T09:51:29.528990022Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision,point-in-time,Imported from 20261001T095133Z-doi-10.64898-2026.07.26.740842.json
+nexcision,stars,2026-10-01T09:51:29.528990022Z,1,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision,point-in-time,Imported from 20261001T095133Z-doi-10.64898-2026.07.26.740842.json
+nexcision,pypi_downloads,2026-10-01T09:51:29.661368528Z,15,ok,PyPI Stats,https://pypistats.org/api/packages/nexcision/recent,trailing 30 days,Imported from 20261001T095133Z-doi-10.64898-2026.07.26.740842.json
+branchsnv,downloads,2026-10-01T09:51:33.632443926Z,41,ok,Anaconda.org,https://api.anaconda.org/package/bioconda/branchsnv,cumulative,Imported from 20261001T095139Z-doi-10.5281-zenodo.21919038.json
+branchsnv,pypi_downloads,2026-10-01T09:51:33.677649222Z,18,ok,PyPI Stats,https://pypistats.org/api/packages/branchsnv/recent,trailing 30 days,Imported from 20261001T095139Z-doi-10.5281-zenodo.21919038.json
+branchsnv,forks,2026-10-01T09:51:33.881222061Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv,point-in-time,Imported from 20261001T095139Z-doi-10.5281-zenodo.21919038.json
+branchsnv,stars,2026-10-01T09:51:33.881222061Z,1,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv,point-in-time,Imported from 20261001T095139Z-doi-10.5281-zenodo.21919038.json
+nexcision,downloads,2026-11-01T10:11:27.762229956Z,152,ok,Anaconda.org,https://api.anaconda.org/package/bioconda/nexcision,cumulative,Imported from 20261101T101131Z-doi-10.64898-2026.07.26.740842.json
+nexcision,forks,2026-11-01T10:11:27.89845549Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision,point-in-time,Imported from 20261101T101131Z-doi-10.64898-2026.07.26.740842.json
+nexcision,stars,2026-11-01T10:11:27.89845549Z,1,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision,point-in-time,Imported from 20261101T101131Z-doi-10.64898-2026.07.26.740842.json
+nexcision,pypi_downloads,2026-11-01T10:11:27.976758606Z,20,ok,PyPI Stats,https://pypistats.org/api/packages/nexcision/recent,trailing 30 days,Imported from 20261101T101131Z-doi-10.64898-2026.07.26.740842.json
+branchsnv,downloads,2026-11-01T10:11:31.801239206Z,102,ok,Anaconda.org,https://api.anaconda.org/package/bioconda/branchsnv,cumulative,Imported from 20261101T101136Z-doi-10.5281-zenodo.21919038.json
+branchsnv,forks,2026-11-01T10:11:32.025167067Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv,point-in-time,Imported from 20261101T101136Z-doi-10.5281-zenodo.21919038.json
+branchsnv,stars,2026-11-01T10:11:32.025167067Z,1,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv,point-in-time,Imported from 20261101T101136Z-doi-10.5281-zenodo.21919038.json
+branchsnv,pypi_downloads,2026-11-01T10:11:32.033156974Z,17,ok,PyPI Stats,https://pypistats.org/api/packages/branchsnv/recent,trailing 30 days,Imported from 20261101T101136Z-doi-10.5281-zenodo.21919038.json
+nexcision,pypi_downloads,2026-12-01T20:34:40.451589668Z,30,ok,PyPI Stats,https://pypistats.org/api/packages/nexcision/recent,trailing 30 days,Imported from 20261201T203504Z-doi-10.64898-2026.07.26.740842.json
+nexcision,forks,2026-12-01T20:34:40.484625015Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision,point-in-time,Imported from 20261201T203504Z-doi-10.64898-2026.07.26.740842.json
+nexcision,stars,2026-12-01T20:34:40.484625015Z,1,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision,point-in-time,Imported from 20261201T203504Z-doi-10.64898-2026.07.26.740842.json
+nexcision,downloads,2026-12-01T20:34:41.025501123Z,176,ok,Anaconda.org,https://api.anaconda.org/package/bioconda/nexcision,cumulative,Imported from 20261201T203504Z-doi-10.64898-2026.07.26.740842.json
+branchsnv,pypi_downloads,2026-12-01T20:35:05.051733305Z,54,ok,PyPI Stats,https://pypistats.org/api/packages/branchsnv/recent,trailing 30 days,Imported from 20261201T203517Z-doi-10.5281-zenodo.21919038.json
+branchsnv,forks,2026-12-01T20:35:05.213920343Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv,point-in-time,Imported from 20261201T203517Z-doi-10.5281-zenodo.21919038.json
+branchsnv,stars,2026-12-01T20:35:05.213920343Z,1,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv,point-in-time,Imported from 20261201T203517Z-doi-10.5281-zenodo.21919038.json
+branchsnv,downloads,2026-12-01T20:35:05.344874328Z,119,ok,Anaconda.org,https://api.anaconda.org/package/bioconda/branchsnv,cumulative,Imported from 20261201T203517Z-doi-10.5281-zenodo.21919038.json

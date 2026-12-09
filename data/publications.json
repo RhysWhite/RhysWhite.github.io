@@ -98,9 +98,9 @@
       "year": 2026,
       "title": "NEXCISION: exact, validated, and scalable excision of genomic regions from phylogenomic NEXUS matrices",
       "authors": "White RT",
-      "journal": "bioRxiv",
-      "citation": "2026.07.26.740842",
-      "doi": "10.64898/2026.07.26.740842",
+      "journal": "Microbial Genomics",
+      "citation": "12:001926",
+      "doi": "10.1099/mgen.0.001926",
       "tags": [
         "methods"
       ],
@@ -109,8 +109,7 @@
         "phylogenomics",
         "validation"
       ],
-      "type": "preprint",
-      "source": "orcid"
+      "source": "curated"
     },
     {
       "year": 2026,

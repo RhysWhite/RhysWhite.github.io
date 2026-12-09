@@ -1,32 +1,44 @@
 {
-  "updated": "2026-12-01T20:35:04.773454154Z",
-  "source": "boast",
-  "snapshot": "20261201T203504Z-doi-10.64898-2026.07.26.740842.json",
   "metrics": {
-    "citations": {
-      "value": 0,
-      "provider": "openalex",
-      "as_of": "2026-12-01T20:34:40.531021873Z"
-    },
     "stars": {
       "value": 1,
-      "provider": "github",
-      "as_of": "2026-12-01T20:34:40.484625015Z"
+      "as_of": "2026-12-01T20:34:40.484625015Z",
+      "provider": "GitHub",
+      "source": "https://api.github.com/repos/RhysWhite/nexcision",
+      "window": "point-in-time",
+      "status": "ok",
+      "attempted_at": "2026-12-01T20:34:40.484625015Z",
+      "detail": "Imported from 20261201T203504Z-doi-10.64898-2026.07.26.740842.json"
     },
-    "release_downloads": {
+    "forks": {
       "value": 0,
-      "provider": "github",
-      "as_of": "2026-12-01T20:34:40.484625015Z"
+      "as_of": "2026-12-01T20:34:40.484625015Z",
+      "provider": "GitHub",
+      "source": "https://api.github.com/repos/RhysWhite/nexcision",
+      "window": "point-in-time",
+      "status": "ok",
+      "attempted_at": "2026-12-01T20:34:40.484625015Z",
+      "detail": "Imported from 20261201T203504Z-doi-10.64898-2026.07.26.740842.json"
     },
     "pypi_downloads": {
       "value": 30,
-      "provider": "pypi",
-      "as_of": "2026-12-01T20:34:40.451589668Z"
+      "as_of": "2026-12-01T20:34:40.451589668Z",
+      "provider": "PyPI Stats",
+      "source": "https://pypistats.org/api/packages/nexcision/recent",
+      "window": "trailing 30 days",
+      "status": "ok",
+      "attempted_at": "2026-12-01T20:34:40.451589668Z",
+      "detail": "Imported from 20261201T203504Z-doi-10.64898-2026.07.26.740842.json"
     },
     "downloads": {
       "value": 176,
-      "provider": "bioconda",
-      "as_of": "2026-12-01T20:34:41.025501123Z"
+      "as_of": "2026-12-01T20:34:41.025501123Z",
+      "provider": "Anaconda.org",
+      "source": "https://api.anaconda.org/package/bioconda/nexcision",
+      "window": "cumulative",
+      "status": "ok",
+      "attempted_at": "2026-12-01T20:34:41.025501123Z",
+      "detail": "Imported from 20261201T203504Z-doi-10.64898-2026.07.26.740842.json"
     }
   }
 }

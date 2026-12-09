@@ -1,32 +1,44 @@
 {
-  "updated": "2026-12-01T20:35:17.689817418Z",
-  "source": "boast",
-  "snapshot": "20261201T203517Z-doi-10.5281-zenodo.21919038.json",
   "metrics": {
-    "citations": {
-      "value": 0,
-      "provider": "openalex",
-      "as_of": "2026-12-01T20:35:04.990373255Z"
-    },
     "stars": {
       "value": 1,
-      "provider": "github",
-      "as_of": "2026-12-01T20:35:05.213920343Z"
+      "as_of": "2026-12-01T20:35:05.213920343Z",
+      "provider": "GitHub",
+      "source": "https://api.github.com/repos/RhysWhite/branchsnv",
+      "window": "point-in-time",
+      "status": "ok",
+      "attempted_at": "2026-12-01T20:35:05.213920343Z",
+      "detail": "Imported from 20261201T203517Z-doi-10.5281-zenodo.21919038.json"
     },
-    "release_downloads": {
-      "value": 1,
-      "provider": "github",
-      "as_of": "2026-12-01T20:35:05.213920343Z"
+    "forks": {
+      "value": 0,
+      "as_of": "2026-12-01T20:35:05.213920343Z",
+      "provider": "GitHub",
+      "source": "https://api.github.com/repos/RhysWhite/branchsnv",
+      "window": "point-in-time",
+      "status": "ok",
+      "attempted_at": "2026-12-01T20:35:05.213920343Z",
+      "detail": "Imported from 20261201T203517Z-doi-10.5281-zenodo.21919038.json"
     },
     "pypi_downloads": {
       "value": 54,
-      "provider": "pypi",
-      "as_of": "2026-12-01T20:35:05.051733305Z"
+      "as_of": "2026-12-01T20:35:05.051733305Z",
+      "provider": "PyPI Stats",
+      "source": "https://pypistats.org/api/packages/branchsnv/recent",
+      "window": "trailing 30 days",
+      "status": "ok",
+      "attempted_at": "2026-12-01T20:35:05.051733305Z",
+      "detail": "Imported from 20261201T203517Z-doi-10.5281-zenodo.21919038.json"
     },
     "downloads": {
       "value": 119,
-      "provider": "bioconda",
-      "as_of": "2026-12-01T20:35:05.344874328Z"
+      "as_of": "2026-12-01T20:35:05.344874328Z",
+      "provider": "Anaconda.org",
+      "source": "https://api.anaconda.org/package/bioconda/branchsnv",
+      "window": "cumulative",
+      "status": "ok",
+      "attempted_at": "2026-12-01T20:35:05.344874328Z",
+      "detail": "Imported from 20261201T203517Z-doi-10.5281-zenodo.21919038.json"
     }
   }
 }

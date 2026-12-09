@@ -9,13 +9,16 @@ The site is plain HTML, CSS and a small amount of JavaScript. There is no Jekyll
 - `index.html` — homepage
 - `research/index.html` — research programme
 - `publications/index.html` — generated publication record + live Altmetric badges
-- `software/index.html` — research software + `boast`-backed reach metrics
+- `software/index.html` — research software and recent observations
+- `software/impact/index.html` — research software impact dashboard
 - `cv/index.html` — generated browser-native CV; **Print / save PDF** uses the browser print engine
 - `about/index.html` — short professional profile
 - `data/publications.json` — single publication dataset used by both Publications and CV
 - `data/publication-overrides.json` — curated topic labels kept separate from bibliographic metadata
-- `data/impact/nexcision.json` — last-known-good software reach values shown by the website
-- `impact/nexcision.toml` — `boast` manifest for NEXCISION
+- `data/impact/projects.json` — explicit repository, package, publication and archive identities
+- `data/impact/history.json` and `history.csv` — timestamped observations, including failed requests
+- `data/impact/{nexcision,branchsnv}.json` — last-known-good values and attempt status
+- `impact/snapshots/` and `impact/legacy/` — original boast records and configuration (archived)
 - `scripts/` — publication/metric update scripts
 - `.github/workflows/` — scheduled publication and software-reach refreshes
 
@@ -24,8 +27,8 @@ The site is plain HTML, CSS and a small amount of JavaScript. There is no Jekyll
 In the GitHub repository:
 
 1. Open **Settings → Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select the default branch and `/ (root)`.
+2. Under **Build and deployment**, choose **GitHub Actions**.
+3. The existing `Deploy website` workflow deploys the `master` branch.
 4. Save.
 
 The committed `.nojekyll` file ensures GitHub serves the static files directly.
@@ -71,26 +74,35 @@ The Publications page uses Altmetric's official DOI badge embed. Badges are live
 
 No Altmetric API key is required for those visible badges.
 
-An optional `ALTMETRIC_KEY` repository secret can also be supplied to `boast` if you have access to an Altmetric Details Page API key. That is separate from the public badge embed.
+## Research software impact
 
-## Research-software reach with `boast`
+`/software/impact/` displays NEXCISION and BRANCHSNV metrics. The existing **Research software reach** workflow runs on the first day of each month, refreshes external GitHub engagement weekly, and searches Europe PMC for candidate studies once per calendar quarter (retrying failed searches on subsequent full runs). A manual dispatch runs the full collection. The existing `Deploy website` workflow listens for its successful completion and deploys from `master`, including bot-authored data commits.
 
-`.github/workflows/impact-snapshot.yml` runs monthly for NEXCISION using `impact/nexcision.toml`.
+The dependency-free collector uses GitHub REST API (the workflow's built-in read token for public repositories), PyPI Stats (`last_month`, trailing 30 days), Anaconda.org (package-level cumulative downloads), Zenodo (unique views/downloads for all versions of one archive), and Crossref (journal DOI citations). Zenodo software and benchmarking records are not added together. External GitHub activity excludes the configured owner, anonymous accounts and identifiable bots; it does not identify all automated or affiliated accounts. GitHub repository notifications remain the way to follow new activity as it occurs. BRANCHSNV has no journal DOI or benchmarking archive configured, so those measures are not represented as zero.
 
-It tracks the linked project across:
+No extra API credentials are required for these public endpoints. The existing ORCID/OpenAlex publication workflows are independent. Metrics for the journal article on the Publications page use OpenAlex; the impact dashboard uses Crossref and labels its source explicitly. Their counts need not agree.
 
-- GitHub — stars and release downloads
-- Bioconda — package downloads
-- scholarly providers — citation/attention measures supported by `boast`
-- Altmetric — only when `ALTMETRIC_KEY` is available
+**Data and interpretation:** `data/impact/history.json` is the append-preserved long-form observation log; `history.csv` is its downloadable equivalent. Each row identifies project, metric, UTC observation, count or null, status, provider, source URL, measurement window and details. A provider failure generates an unavailable row and retains the last successful value with its original date. GitHub Actions issues a warning instead of aborting deployment of other successful metrics. The dashboard also marks older observations. A genuine zero is displayed as zero. Rolling PyPI counts must not be summed to estimate calendar-year downloads. Date filters show observed endpoints and net changes for non-rolling measures, not a reconstructed daily series. The period-summary CSV exports the first and last available observations for every metric and both projects in the selected date range, with no inferred totals for missing observations. Downloads are not users or installations. Provider corrections can decrease cumulative counts.
 
-The workflow commits the raw timestamped `boast` snapshots in `impact/snapshots/` and converts the newest usable values into `data/impact/nexcision.json` for the site.
+The original boast snapshots (August–December 2026) remain unchanged in `impact/snapshots/`. Only equivalent historical GitHub stars/forks, PyPI trailing 30-day downloads, and Bioconda cumulative downloads are imported. Previous preprint or software archive citation counts are excluded from the new journal article series. `impact/legacy/` contains the original boast manifests and converter for provenance only; do not use them to overwrite the current data.
 
-Provider failures do not blank the public website. The last valid committed metrics remain visible, while the failed Action still turns red so the problem is not hidden.
+**Published use:** quarterly Europe PMC search candidates are saved to `data/impact/study-candidates.json` (up to 1,000 hits per project, with an explicit truncation flag). Search hits are not counted as use. Review the methods/full text, exclude the tool paper, preprints, duplicate versions, self-use and mentions that do not establish use. Update `data/impact/verified-studies.json` manually, setting `reviewed_on` to the UTC date of the review and recording each independent journal article with `doi` (bare DOI), `title`, and `evidence` (a concise description of where actual use was established). If a review finds none, use an empty studies list with a review date; without a review date the website says not reviewed. The public register is a lower bound. To rebuild after a manual review:
 
-The workflow currently pins `boast` to `0.5.0`; update `BOAST_VERSION` deliberately when adopting a newer release.
+```bash
+python scripts/collect_software_metrics.py --offline
+```
 
-To initialise metrics immediately, open **Actions → Research software reach → Run workflow**.
+To test or collect locally:
+
+```bash
+python -m unittest discover -s scripts/tests -v
+python scripts/collect_software_metrics.py --offline
+# Optional: actual public API requests, not required for local preview.
+python scripts/collect_software_metrics.py
+python -m http.server 8000
+```
+
+Visit `http://localhost:8000/software/impact/` (serve the repository root). To initialise current metrics on GitHub, open **Actions → Research software reach → Run workflow** on `master`. If scheduled workflows were disabled because of inactivity, re-enable this workflow first. Watch the run for provider warnings and then check **Deploy website** and the dashboard. Add future public tools deliberately via `projects.json`, the review register and the website links; do not include unpublished or unlisted projects.
 
 ## Google Scholar
 
@@ -115,4 +127,4 @@ Replace `assets/img/rhys-white.jpg` with a new image using the same filename to 
 
 The current website was rebuilt in 2026 as a framework-free static site using bespoke HTML, CSS, JavaScript and Python tooling. The repository previously used an Academic Pages/Minimal Mistakes-derived site; a repository provenance audit found no substantial retained code or code assets from that theme in the current implementation.
 
-External services and tools used by the current site include GitHub Pages, ORCID, OpenAlex, Altmetric and `boast`. Relevant acknowledgements are provided on the website and in the repository where appropriate.
+External services and tools used by the current site include GitHub Pages, ORCID, OpenAlex, Altmetric, Crossref, PyPI Stats, Anaconda.org, Zenodo, Europe PMC and historical `boast` snapshots. Relevant acknowledgements are provided on the website and in the repository where appropriate.

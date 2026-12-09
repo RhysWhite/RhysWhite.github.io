@@ -66,8 +66,16 @@
           const value = item && typeof item === 'object' ? item.value : item;
           if (value === undefined || value === null || value === '') return;
           const numericValue = Number(value);
-          if (Number.isFinite(numericValue) && numericValue <= 0) return;
+          if (!Number.isFinite(numericValue) || numericValue < 0) return;
           el.textContent = formatMetric(value);
+          if (item?.as_of) {
+            const stamp = item.as_of.slice(0, 10);
+            el.parentElement.title = `Observed ${stamp} UTC · ${item.provider || "source"}${item.status === "stale" ? " · last successful value" : ""}`;
+            const date = document.createElement("small");
+            date.className = "metric-date";
+            date.textContent = stamp + (item.status === "stale" ? " · stale" : "");
+            el.parentElement.append(date);
+          }
           el.closest('div')?.removeAttribute('hidden');
           populated += 1;
         });
@@ -76,10 +84,10 @@
       if (populated) {
         document.querySelectorAll(`[data-impact-pending="${name}"]`).forEach(el => el.hidden = true);
       }
-      if (data.updated) {
-        const d = new Date(data.updated);
-        const label = Number.isNaN(d.getTime()) ? data.updated : d.toLocaleDateString('en-NZ', { year: 'numeric', month: 'short' });
-        document.querySelectorAll(`[data-impact-updated="${name}"]`).forEach(el => el.textContent = `boast snapshot · ${label}`);
+      const dates = Object.values(metrics).map(m => m.as_of).filter(Boolean).sort();
+      if (dates.length) {
+        const newest = dates[dates.length - 1].slice(0, 10);
+        document.querySelectorAll(`[data-impact-updated="${name}"]`).forEach(el => el.textContent = `Latest observation · ${newest} UTC`);
       }
     } catch (_) {
       // Last-known-good static site remains fully usable if a metric fetch fails.

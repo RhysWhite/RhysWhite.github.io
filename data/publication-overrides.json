@@ -203,14 +203,7 @@
     ]
   },
   "10.64898/2026.07.26.740842": {
-    "tags": [
-      "methods"
-    ],
-    "labels": [
-      "research software",
-      "phylogenomics",
-      "validation"
-    ]
+    "exclude": true
   },
   "10.1071/ma26020": {
     "tags": [
@@ -353,6 +346,21 @@
       "AMR",
       "nanopore",
       "metagenomics"
+    ]
+  },
+  "10.1099/mgen.0.001926": {
+    "year": 2026,
+    "title": "NEXCISION: exact, validated, and scalable excision of genomic regions from phylogenomic NEXUS matrices",
+    "authors": "White RT",
+    "journal": "Microbial Genomics",
+    "citation": "12:001926",
+    "tags": [
+      "methods"
+    ],
+    "labels": [
+      "research software",
+      "phylogenomics",
+      "validation"
     ]
   }
 }

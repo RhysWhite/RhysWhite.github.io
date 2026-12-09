@@ -661,116 +661,29 @@ h1 { margin: 0; font-size: clamp(3rem, 7vw, 6.4rem); max-width: 12ch; }
   pointer-events: none;
 }
 
-/* --- BacSelect public genome resource --- */
-.bacselect-home {
-  background: #f7f5ff;
-  border-top: 1px solid rgba(107, 78, 255, .10);
-  border-bottom: 1px solid rgba(107, 78, 255, .10);
-}
-.bacselect-feature {
-  display: grid;
-  grid-template-columns: .88fr 1.12fr;
-  gap: 50px;
-  align-items: center;
-}
-.bacselect-visual {
-  position: relative;
-  min-height: 420px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 42px;
-  overflow: hidden;
-  border: 1px solid #d9d0ff;
-  border-radius: 24px;
-  background: #fff;
-  box-shadow: 0 20px 60px rgba(84, 52, 201, .08);
-}
-.bacselect-visual::before {
-  content: "";
-  position: absolute;
-  width: 330px;
-  height: 330px;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(107,78,255,.10) 0, rgba(107,78,255,0) 70%);
-}
-.bacselect-visual img {
-  position: relative;
-  z-index: 1;
-  width: min(330px, 82%);
-}
-.bacselect-scale {
-  position: absolute;
-  z-index: 2;
-  left: 28px;
-  right: 28px;
-  bottom: 24px;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  color: #8f949e;
-  font-size: .74rem;
-  font-weight: 760;
-}
-.bacselect-scale i {
-  flex: 1;
-  height: 2px;
-  background: linear-gradient(90deg, #d9d0ff, #6b4eff);
-}
-.bacselect-copy .eyebrow { margin-top: 22px; margin-bottom: 10px; color: #6b4eff; }
-.bacselect-copy h2 { margin: 0 0 8px; font-size: clamp(2.6rem, 5vw, 4.8rem); color: #191b21; }
-.bacselect-copy > p:not(.eyebrow):not(.bacselect-tagline) { color: #626773; }
-.bacselect-tagline { margin: 0 0 18px; color: #5434c9 !important; font-size: 1.12rem; font-weight: 760; }
-.bacselect-badge { background: #eee9ff; color: #5434c9; }
-.bacselect-facts { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; margin-top: 24px; }
-.bacselect-facts > div { padding: 14px; border: 1px solid #d9d0ff; border-radius: 12px; background: rgba(255,255,255,.72); }
-.bacselect-facts strong { display: block; color: #191b21; font-size: 1.15rem; line-height: 1.1; }
-.bacselect-facts span { display: block; margin-top: 5px; color: #777c87; font-size: .72rem; line-height: 1.35; }
-.bacselect-card { grid-column: 1 / -1; border-color: #d9d0ff; background: #fbfaff; }
-.bacselect-card-head { display: grid; grid-template-columns: 112px minmax(0,1fr); gap: 26px; align-items: center; margin-bottom: 20px; }
-.bacselect-card-head img { width: 112px; height: 112px; }
-.bacselect-card-head h2 { margin-bottom: 5px; color: #191b21; }
-.bacselect-card .note { border-left-color: #6b4eff; background: #eee9ff; color: #4b3e75; }
-.bacselect-card .button.primary { background: #191b21; border-color: #191b21; }
-.bacselect-card .button:not(.primary) { border-color: #6b4eff; color: #5434c9; }
-
-@media (max-width: 980px) {
-  .bacselect-feature { grid-template-columns: 1fr; gap: 30px; }
-  .bacselect-visual { min-height: 360px; }
-}
-@media (max-width: 760px) {
-  .bacselect-visual { min-height: 300px; padding: 30px; }
-  .bacselect-facts { grid-template-columns: 1fr; }
-  .bacselect-card-head { grid-template-columns: 76px minmax(0,1fr); gap: 18px; }
-  .bacselect-card-head img { width: 76px; height: 76px; }
-}
-
-/* BacSelect canonical metadata status */
-.bacselect-live {
-  margin-top: 18px;
-  padding: 14px 16px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 18px;
-  border: 1px solid #d9d0ff;
-  border-radius: 12px;
-  background: rgba(255,255,255,.78);
-}
-.bacselect-live > div { min-width: 0; }
-.bacselect-live-label {
-  display: block;
-  margin-bottom: 3px;
-  color: #777c87;
-  font-size: .70rem;
-  font-weight: 760;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-}
-.bacselect-live strong { display: block; color: #191b21; line-height: 1.3; }
-.bacselect-live a { flex: 0 0 auto; color: #5434c9; font-weight: 760; text-decoration: none; }
-.bacselect-live a:hover { text-decoration: underline; }
-
-@media (max-width: 760px) {
-  .bacselect-live { align-items: flex-start; flex-direction: column; gap: 10px; }
-}
+/* Research software impact: maintain the existing site's palette and typography. */
+.impact-callout { display:flex; align-items:center; justify-content:space-between; gap:24px; padding:28px; margin-top:28px; background:var(--surface-soft); border:1px solid var(--line); border-radius:16px; }
+.impact-callout h2 { margin:.25rem 0; }
+.impact-callout p { margin-bottom:0; }
+.impact-callout .button { flex-shrink:0; }
+.metric-date { display:block; font-size:.65rem; color:var(--muted); margin-top:5px; }
+.impact-project { border:1px solid var(--line); border-radius:16px; padding:24px; background:white; margin-bottom:22px; }
+.impact-project h2 { margin:0 0 8px; }
+.impact-metrics { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin:20px 0; }
+.impact-metric { border:1px solid var(--line); border-radius:10px; padding:14px; min-width:0; }
+.impact-metric strong { display:block; font-size:1.65rem; color:var(--brand-dark); font-variant-numeric:tabular-nums; }
+.impact-metric span,.impact-metric small { display:block; color:var(--muted); font-size:.78rem; line-height:1.35; overflow-wrap:anywhere; }
+.impact-metric a { font-size:.75rem; }
+.impact-controls { display:flex; flex-wrap:wrap; align-items:end; gap:14px; margin:20px 0; }
+.impact-controls label { display:grid; gap:5px; font-size:.85rem; font-weight:650; }
+.impact-controls select,.impact-controls input { padding:8px 10px; border:1px solid var(--line); border-radius:6px; background:white; color:inherit; font:inherit; max-width:100%; }
+.impact-chart { width:100%; min-height:120px; }
+.impact-chart svg { display:block; width:100%; height:auto; max-height:330px; }
+.impact-chart text { font-family:inherit; fill:var(--muted); font-size:12px; }
+.impact-table-wrap { overflow-x:auto; margin-top:15px; }
+.impact-table { width:100%; border-collapse:collapse; font-size:.86rem; }
+.impact-table th,.impact-table td { text-align:left; padding:10px; border-bottom:1px solid var(--line); white-space:nowrap; }
+.impact-table th { color:var(--brand-dark); }
+.impact-explainer { max-width:80ch; }
+@media(max-width:760px){ .impact-callout { flex-direction:column; align-items:flex-start; }.impact-metrics{grid-template-columns:repeat(2,minmax(0,1fr));}.impact-project{padding:16px;} }
+@media(max-width:380px){ .impact-metrics{grid-template-columns:1fr;} }
