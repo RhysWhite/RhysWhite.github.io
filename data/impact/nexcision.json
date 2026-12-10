@@ -2,32 +2,32 @@
   "metrics": {
     "stars": {
       "value": 1,
-      "as_of": "2026-12-09T21:50:08Z",
+      "as_of": "2026-12-10T01:51:13Z",
       "provider": "GitHub",
       "source": "https://api.github.com/repos/RhysWhite/nexcision",
       "window": "point-in-time",
       "status": "ok",
-      "attempted_at": "2026-12-09T21:50:08Z",
+      "attempted_at": "2026-12-10T01:51:13Z",
       "detail": ""
     },
     "forks": {
       "value": 0,
-      "as_of": "2026-12-09T21:50:08Z",
+      "as_of": "2026-12-10T01:51:13Z",
       "provider": "GitHub",
       "source": "https://api.github.com/repos/RhysWhite/nexcision",
       "window": "point-in-time",
       "status": "ok",
-      "attempted_at": "2026-12-09T21:50:08Z",
+      "attempted_at": "2026-12-10T01:51:13Z",
       "detail": ""
     },
     "pypi_downloads": {
-      "value": 29,
-      "as_of": "2026-12-09T21:50:08Z",
+      "value": 28,
+      "as_of": "2026-12-10T01:51:13Z",
       "provider": "PyPI Stats",
       "source": "https://pypistats.org/api/packages/nexcision/recent",
       "window": "trailing 30 days",
       "status": "ok",
-      "attempted_at": "2026-12-09T21:50:08Z",
+      "attempted_at": "2026-12-10T01:51:13Z",
       "detail": ""
     },
     "downloads": {
@@ -37,87 +37,87 @@
       "source": "https://api.anaconda.org/package/bioconda/nexcision",
       "window": "cumulative",
       "status": "stale",
-      "attempted_at": "2026-12-09T21:50:08Z",
-      "detail": "KeyError"
+      "attempted_at": "2026-12-10T01:51:13Z",
+      "detail": "TimeoutError"
     },
     "zenodo_views": {
-      "value": 69,
-      "as_of": "2026-12-09T21:50:08Z",
+      "value": 71,
+      "as_of": "2026-12-10T01:51:13Z",
       "provider": "Zenodo",
-      "source": "https://zenodo.org/api/records/23357032",
+      "source": "https://zenodo.org/api/records/25028271",
       "window": "all versions; unique views",
       "status": "ok",
-      "attempted_at": "2026-12-09T21:50:08Z",
+      "attempted_at": "2026-12-10T01:51:13Z",
       "detail": ""
     },
     "zenodo_downloads": {
       "value": 2,
-      "as_of": "2026-12-09T21:50:08Z",
+      "as_of": "2026-12-10T01:51:13Z",
       "provider": "Zenodo",
-      "source": "https://zenodo.org/api/records/23357032",
+      "source": "https://zenodo.org/api/records/25028271",
       "window": "all versions; unique downloads",
       "status": "ok",
-      "attempted_at": "2026-12-09T21:50:08Z",
+      "attempted_at": "2026-12-10T01:51:13Z",
       "detail": ""
     },
     "benchmark_views": {
       "value": 25,
-      "as_of": "2026-12-09T21:50:08Z",
+      "as_of": "2026-12-10T01:51:13Z",
       "provider": "Zenodo",
       "source": "https://zenodo.org/api/records/21935598",
       "window": "all versions; unique views",
       "status": "ok",
-      "attempted_at": "2026-12-09T21:50:08Z",
+      "attempted_at": "2026-12-10T01:51:13Z",
       "detail": ""
     },
     "benchmark_downloads": {
       "value": 4,
-      "as_of": "2026-12-09T21:50:08Z",
+      "as_of": "2026-12-10T01:51:13Z",
       "provider": "Zenodo",
       "source": "https://zenodo.org/api/records/21935598",
       "window": "all versions; unique downloads",
       "status": "ok",
-      "attempted_at": "2026-12-09T21:50:08Z",
+      "attempted_at": "2026-12-10T01:51:13Z",
       "detail": ""
     },
     "citations": {
       "value": 0,
-      "as_of": "2026-12-09T21:50:08Z",
+      "as_of": "2026-12-10T01:51:13Z",
       "provider": "Crossref",
       "source": "https://api.crossref.org/works/10.1099%2Fmgen.0.001926",
       "window": "cumulative; journal article DOI only",
       "status": "ok",
-      "attempted_at": "2026-12-09T21:50:08Z",
+      "attempted_at": "2026-12-10T01:51:13Z",
       "detail": ""
     },
     "external_issues": {
       "value": 0,
-      "as_of": "2026-12-09T21:50:08Z",
+      "as_of": "2026-12-10T01:51:13Z",
       "provider": "GitHub",
       "source": "https://api.github.com/repos/RhysWhite/nexcision/issues?state=all&per_page=100",
       "window": "currently visible issues, all states",
       "status": "ok",
-      "attempted_at": "2026-12-09T21:50:08Z",
+      "attempted_at": "2026-12-10T01:51:13Z",
       "detail": ""
     },
     "external_prs": {
       "value": 0,
-      "as_of": "2026-12-09T21:50:08Z",
+      "as_of": "2026-12-10T01:51:13Z",
       "provider": "GitHub",
       "source": "https://api.github.com/repos/RhysWhite/nexcision/issues?state=all&per_page=100",
       "window": "currently visible pull requests, all states",
       "status": "ok",
-      "attempted_at": "2026-12-09T21:50:08Z",
+      "attempted_at": "2026-12-10T01:51:13Z",
       "detail": ""
     },
     "external_contributors": {
       "value": 0,
-      "as_of": "2026-12-09T21:50:08Z",
+      "as_of": "2026-12-10T01:51:13Z",
       "provider": "GitHub",
       "source": "https://api.github.com/repos/RhysWhite/nexcision/contributors?per_page=100&anon=false",
       "window": "identified default-branch commit contributors",
       "status": "ok",
-      "attempted_at": "2026-12-09T21:50:08Z",
+      "attempted_at": "2026-12-10T01:51:13Z",
       "detail": ""
     }
   }

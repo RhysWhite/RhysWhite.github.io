@@ -78,3 +78,27 @@ nexcision,pypi_downloads,2026-12-09T21:50:08Z,29,ok,PyPI Stats,https://pypistats
 nexcision,stars,2026-12-09T21:50:08Z,1,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision,point-in-time,
 nexcision,zenodo_downloads,2026-12-09T21:50:08Z,2,ok,Zenodo,https://zenodo.org/api/records/23357032,all versions; unique downloads,
 nexcision,zenodo_views,2026-12-09T21:50:08Z,69,ok,Zenodo,https://zenodo.org/api/records/23357032,all versions; unique views,
+branchsnv,benchmark_downloads,2026-12-10T01:51:13Z,,not_applicable,Zenodo,,all versions; unique downloads,No archive configured
+branchsnv,benchmark_views,2026-12-10T01:51:13Z,,not_applicable,Zenodo,,all versions; unique views,No archive configured
+branchsnv,citations,2026-12-10T01:51:13Z,,not_applicable,Crossref,,cumulative; journal article DOI only,No journal publication DOI configured
+branchsnv,downloads,2026-12-10T01:51:13Z,,unavailable,Anaconda.org,https://api.anaconda.org/package/bioconda/branchsnv,cumulative,HTTPError
+branchsnv,external_contributors,2026-12-10T01:51:13Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv/contributors?per_page=100&anon=false,identified default-branch commit contributors,
+branchsnv,external_issues,2026-12-10T01:51:13Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv/issues?state=all&per_page=100,"currently visible issues, all states",
+branchsnv,external_prs,2026-12-10T01:51:13Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv/issues?state=all&per_page=100,"currently visible pull requests, all states",
+branchsnv,forks,2026-12-10T01:51:13Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv,point-in-time,
+branchsnv,pypi_downloads,2026-12-10T01:51:13Z,56,ok,PyPI Stats,https://pypistats.org/api/packages/branchsnv/recent,trailing 30 days,
+branchsnv,stars,2026-12-10T01:51:13Z,1,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv,point-in-time,
+branchsnv,zenodo_downloads,2026-12-10T01:51:13Z,10,ok,Zenodo,https://zenodo.org/api/records/21919038,all versions; unique downloads,
+branchsnv,zenodo_views,2026-12-10T01:51:13Z,81,ok,Zenodo,https://zenodo.org/api/records/21919038,all versions; unique views,
+nexcision,benchmark_downloads,2026-12-10T01:51:13Z,4,ok,Zenodo,https://zenodo.org/api/records/21935598,all versions; unique downloads,
+nexcision,benchmark_views,2026-12-10T01:51:13Z,25,ok,Zenodo,https://zenodo.org/api/records/21935598,all versions; unique views,
+nexcision,citations,2026-12-10T01:51:13Z,0,ok,Crossref,https://api.crossref.org/works/10.1099%2Fmgen.0.001926,cumulative; journal article DOI only,
+nexcision,downloads,2026-12-10T01:51:13Z,,unavailable,Anaconda.org,https://api.anaconda.org/package/bioconda/nexcision,cumulative,TimeoutError
+nexcision,external_contributors,2026-12-10T01:51:13Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision/contributors?per_page=100&anon=false,identified default-branch commit contributors,
+nexcision,external_issues,2026-12-10T01:51:13Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision/issues?state=all&per_page=100,"currently visible issues, all states",
+nexcision,external_prs,2026-12-10T01:51:13Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision/issues?state=all&per_page=100,"currently visible pull requests, all states",
+nexcision,forks,2026-12-10T01:51:13Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision,point-in-time,
+nexcision,pypi_downloads,2026-12-10T01:51:13Z,28,ok,PyPI Stats,https://pypistats.org/api/packages/nexcision/recent,trailing 30 days,
+nexcision,stars,2026-12-10T01:51:13Z,1,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision,point-in-time,
+nexcision,zenodo_downloads,2026-12-10T01:51:13Z,2,ok,Zenodo,https://zenodo.org/api/records/25028271,all versions; unique downloads,
+nexcision,zenodo_views,2026-12-10T01:51:13Z,71,ok,Zenodo,https://zenodo.org/api/records/25028271,all versions; unique views,
