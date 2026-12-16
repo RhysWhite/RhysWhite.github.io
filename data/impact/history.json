@@ -1923,5 +1923,71 @@
     "source": "https://zenodo.org/api/records/25028271",
     "window": "all versions; unique views",
     "detail": ""
+  },
+  {
+    "project": "branchsnv",
+    "metric": "external_contributors",
+    "observed_at": "2026-12-16T14:53:58Z",
+    "value": 0,
+    "status": "ok",
+    "provider": "GitHub",
+    "source": "https://api.github.com/repos/RhysWhite/branchsnv/contributors?per_page=100&anon=false",
+    "window": "identified default-branch commit contributors",
+    "detail": ""
+  },
+  {
+    "project": "branchsnv",
+    "metric": "external_issues",
+    "observed_at": "2026-12-16T14:53:58Z",
+    "value": 0,
+    "status": "ok",
+    "provider": "GitHub",
+    "source": "https://api.github.com/repos/RhysWhite/branchsnv/issues?state=all&per_page=100",
+    "window": "currently visible issues, all states",
+    "detail": ""
+  },
+  {
+    "project": "branchsnv",
+    "metric": "external_prs",
+    "observed_at": "2026-12-16T14:53:58Z",
+    "value": 0,
+    "status": "ok",
+    "provider": "GitHub",
+    "source": "https://api.github.com/repos/RhysWhite/branchsnv/issues?state=all&per_page=100",
+    "window": "currently visible pull requests, all states",
+    "detail": ""
+  },
+  {
+    "project": "nexcision",
+    "metric": "external_contributors",
+    "observed_at": "2026-12-16T14:53:58Z",
+    "value": 0,
+    "status": "ok",
+    "provider": "GitHub",
+    "source": "https://api.github.com/repos/RhysWhite/nexcision/contributors?per_page=100&anon=false",
+    "window": "identified default-branch commit contributors",
+    "detail": ""
+  },
+  {
+    "project": "nexcision",
+    "metric": "external_issues",
+    "observed_at": "2026-12-16T14:53:58Z",
+    "value": 0,
+    "status": "ok",
+    "provider": "GitHub",
+    "source": "https://api.github.com/repos/RhysWhite/nexcision/issues?state=all&per_page=100",
+    "window": "currently visible issues, all states",
+    "detail": ""
+  },
+  {
+    "project": "nexcision",
+    "metric": "external_prs",
+    "observed_at": "2026-12-16T14:53:58Z",
+    "value": 0,
+    "status": "ok",
+    "provider": "GitHub",
+    "source": "https://api.github.com/repos/RhysWhite/nexcision/issues?state=all&per_page=100",
+    "window": "currently visible pull requests, all states",
+    "detail": ""
   }
 ]

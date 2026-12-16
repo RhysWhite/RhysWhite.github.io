@@ -92,32 +92,32 @@
     },
     "external_issues": {
       "value": 0,
-      "as_of": "2026-12-13T11:16:18Z",
+      "as_of": "2026-12-16T14:53:58Z",
       "provider": "GitHub",
       "source": "https://api.github.com/repos/RhysWhite/branchsnv/issues?state=all&per_page=100",
       "window": "currently visible issues, all states",
       "status": "ok",
-      "attempted_at": "2026-12-13T11:16:18Z",
+      "attempted_at": "2026-12-16T14:53:58Z",
       "detail": ""
     },
     "external_prs": {
       "value": 0,
-      "as_of": "2026-12-13T11:16:18Z",
+      "as_of": "2026-12-16T14:53:58Z",
       "provider": "GitHub",
       "source": "https://api.github.com/repos/RhysWhite/branchsnv/issues?state=all&per_page=100",
       "window": "currently visible pull requests, all states",
       "status": "ok",
-      "attempted_at": "2026-12-13T11:16:18Z",
+      "attempted_at": "2026-12-16T14:53:58Z",
       "detail": ""
     },
     "external_contributors": {
       "value": 0,
-      "as_of": "2026-12-13T11:16:18Z",
+      "as_of": "2026-12-16T14:53:58Z",
       "provider": "GitHub",
       "source": "https://api.github.com/repos/RhysWhite/branchsnv/contributors?per_page=100&anon=false",
       "window": "identified default-branch commit contributors",
       "status": "ok",
-      "attempted_at": "2026-12-13T11:16:18Z",
+      "attempted_at": "2026-12-16T14:53:58Z",
       "detail": ""
     }
   }
