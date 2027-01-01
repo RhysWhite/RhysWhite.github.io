@@ -1,12 +1,20 @@
 {
   "nexcision": {
-    "quarter": "2026-Q4",
-    "searched_at": "2026-12-09T21:50:08Z",
+    "quarter": "2027-Q1",
+    "searched_at": "2027-01-01T10:46:32Z",
     "query": "(\"NEXCISION\" OR \"github.com/RhysWhite/nexcision\")",
     "status": "ok",
-    "reported_hits": 5,
+    "reported_hits": 6,
     "truncated": false,
     "candidates": [
+      {
+        "id": "43159121",
+        "source": "MED",
+        "doi": "10.1099/mgen.0.001926",
+        "title": "NEXCISION: exact, validated, and scalable excision of genomic regions from phylogenomic NEXUS matrices.",
+        "authorString": "White RT.",
+        "pubYear": "2026"
+      },
       {
         "id": "PPR1288820",
         "source": "PPR",
@@ -50,8 +58,8 @@
     ]
   },
   "branchsnv": {
-    "quarter": "2026-Q4",
-    "searched_at": "2026-12-09T21:50:08Z",
+    "quarter": "2027-Q1",
+    "searched_at": "2027-01-01T10:46:32Z",
     "query": "(\"BRANCHSNV\" OR \"github.com/RhysWhite/branchsnv\")",
     "status": "ok",
     "reported_hits": 0,

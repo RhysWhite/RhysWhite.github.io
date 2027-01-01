@@ -192,3 +192,27 @@ branchsnv,external_prs,2026-12-30T11:17:11Z,0,ok,GitHub,https://api.github.com/r
 nexcision,external_contributors,2026-12-30T11:17:11Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision/contributors?per_page=100&anon=false,identified default-branch commit contributors,
 nexcision,external_issues,2026-12-30T11:17:11Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision/issues?state=all&per_page=100,"currently visible issues, all states",
 nexcision,external_prs,2026-12-30T11:17:11Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision/issues?state=all&per_page=100,"currently visible pull requests, all states",
+branchsnv,benchmark_downloads,2027-01-01T10:46:32Z,,not_applicable,Zenodo,,all versions; unique downloads,No archive configured
+branchsnv,benchmark_views,2027-01-01T10:46:32Z,,not_applicable,Zenodo,,all versions; unique views,No archive configured
+branchsnv,citations,2027-01-01T10:46:32Z,,not_applicable,Crossref,,cumulative; journal article DOI only,No journal publication DOI configured
+branchsnv,downloads,2027-01-01T10:46:32Z,,unavailable,Anaconda.org,https://api.anaconda.org/package/bioconda/branchsnv,cumulative,KeyError
+branchsnv,external_contributors,2027-01-01T10:46:32Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv/contributors?per_page=100&anon=false,identified default-branch commit contributors,
+branchsnv,external_issues,2027-01-01T10:46:32Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv/issues?state=all&per_page=100,"currently visible issues, all states",
+branchsnv,external_prs,2027-01-01T10:46:32Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv/issues?state=all&per_page=100,"currently visible pull requests, all states",
+branchsnv,forks,2027-01-01T10:46:32Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv,point-in-time,
+branchsnv,pypi_downloads,2027-01-01T10:46:32Z,63,ok,PyPI Stats,https://pypistats.org/api/packages/branchsnv/recent,trailing 30 days,
+branchsnv,stars,2027-01-01T10:46:32Z,1,ok,GitHub,https://api.github.com/repos/RhysWhite/branchsnv,point-in-time,
+branchsnv,zenodo_downloads,2027-01-01T10:46:32Z,13,ok,Zenodo,https://zenodo.org/api/records/21919038,all versions; unique downloads,
+branchsnv,zenodo_views,2027-01-01T10:46:32Z,93,ok,Zenodo,https://zenodo.org/api/records/21919038,all versions; unique views,
+nexcision,benchmark_downloads,2027-01-01T10:46:32Z,8,ok,Zenodo,https://zenodo.org/api/records/25151504,all versions; unique downloads,
+nexcision,benchmark_views,2027-01-01T10:46:32Z,29,ok,Zenodo,https://zenodo.org/api/records/25151504,all versions; unique views,
+nexcision,citations,2027-01-01T10:46:32Z,0,ok,Crossref,https://api.crossref.org/works/10.1099%2Fmgen.0.001926,cumulative; journal article DOI only,
+nexcision,downloads,2027-01-01T10:46:32Z,,unavailable,Anaconda.org,https://api.anaconda.org/package/bioconda/nexcision,cumulative,KeyError
+nexcision,external_contributors,2027-01-01T10:46:32Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision/contributors?per_page=100&anon=false,identified default-branch commit contributors,
+nexcision,external_issues,2027-01-01T10:46:32Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision/issues?state=all&per_page=100,"currently visible issues, all states",
+nexcision,external_prs,2027-01-01T10:46:32Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision/issues?state=all&per_page=100,"currently visible pull requests, all states",
+nexcision,forks,2027-01-01T10:46:32Z,0,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision,point-in-time,
+nexcision,pypi_downloads,2027-01-01T10:46:32Z,133,ok,PyPI Stats,https://pypistats.org/api/packages/nexcision/recent,trailing 30 days,
+nexcision,stars,2027-01-01T10:46:32Z,2,ok,GitHub,https://api.github.com/repos/RhysWhite/nexcision,point-in-time,
+nexcision,zenodo_downloads,2027-01-01T10:46:32Z,5,ok,Zenodo,https://zenodo.org/api/records/25028271,all versions; unique downloads,
+nexcision,zenodo_views,2027-01-01T10:46:32Z,91,ok,Zenodo,https://zenodo.org/api/records/25028271,all versions; unique views,
